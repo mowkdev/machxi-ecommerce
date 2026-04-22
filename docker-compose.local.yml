@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:15
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_USER: mach-db-user
+      POSTGRES_PASSWORD: HxKJ1btMMSjraDouag7W
+      POSTGRES_DB: mach-db
+    volumes:
+      - local_pg_data:/var/lib/postgresql/data
+
+volumes:
+  local_pg_data:
